@@ -1,0 +1,6 @@
+.next/
+node_modules/
+work/pnpm-store/
+.codex/
+.agents/
+.DS_Store
